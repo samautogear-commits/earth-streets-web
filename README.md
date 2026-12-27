@@ -2,6 +2,9 @@
 
 Play it here: https://samautogear-commits.github.io/earth-streets-web/
 
+**[Type any address and start there](https://samautogear-commits.github.io/visit/)**
+
+
 ## How it was made
 
 The idea and the wishes come from a person, the code was written with the AI tool Claude Code, in the Godot Engine 4.
